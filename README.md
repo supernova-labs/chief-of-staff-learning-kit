@@ -38,19 +38,19 @@ nenhum e não altera o seu mandato sem sua confirmação.
 ### ChatGPT / Codex (app desktop)
 
 1. Em **Plugins**, clique em **Adicionar** → **Adicionar marketplace**.
-2. Cole na origem: `https://github.com/osirhis/chief-of-staff-learning-kit`
+2. Cole na origem: `https://github.com/supernova-labs/chief-of-staff-learning-kit`
 3. Instale o plugin **Chief Of Staff Learning Kit**.
 
 ### Claude Code
 
 ```text
-/plugin install chief-of-staff-learning-kit --marketplace osirhis/chief-of-staff-learning-kit
+/plugin install chief-of-staff-learning-kit --marketplace supernova-labs/chief-of-staff-learning-kit
 ```
 
 Ou em dois passos:
 
 ```text
-/plugin marketplace add osirhis/chief-of-staff-learning-kit
+/plugin marketplace add supernova-labs/chief-of-staff-learning-kit
 /plugin install chief-of-staff-learning-kit@chief-of-staff-learning
 ```
 
